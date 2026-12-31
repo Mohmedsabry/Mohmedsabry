@@ -9,8 +9,8 @@
 
 ## 👨‍💻 About me
 
-- 📱 I build features of a sports app for Android and iOS with **Kotlin Multiplatform**
-- 🩺 Before that, I worked on two medical apps on Google Play, with a real-time voice assistant and three languages
+- 📱 I build features of [**Zamalkawy**](https://play.google.com/store/apps/details?id=com.thegeex.zamalkawy), a sports app for Android and iOS, with **Kotlin Multiplatform**
+- 🩺 Before that, I worked on two medical apps, **MedicaProf** and **MedicaProf Pro**
 - 🔎 Open to Android and KMP roles, in Egypt or remote
 
 ## 🛠️ Tech stack
@@ -37,9 +37,39 @@
 ![JUnit](https://img.shields.io/badge/JUnit-24324A?style=flat-square)
 ![Turbine](https://img.shields.io/badge/Turbine-24324A?style=flat-square)
 
-## 🚀 Projects
+## 💼 Apps I've worked on
 
-My work apps are private, so these are my own learning projects from 2023 and 2024.
+These are team projects. The code belongs to the companies, so only the store links are public.
+
+### ⚽ Zamalkawy
+
+Zamalek fan app for Android and iOS, with 500K+ downloads on Google Play. I joined in September 2026.
+
+- Built Matching Pairs, a memory game with levels, sound and animations
+- Developed major parts of Deals: vouchers, points, refunds and QR codes
+- Built Near Me with Google Maps and location search
+- Redesigned the live match cards, with colors taken from each team's logo
+
+**Built with:** Kotlin Multiplatform, Compose Multiplatform, Ktor, Koin, Room
+
+[![Google Play](https://img.shields.io/badge/Google_Play-1E8E4E?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.thegeex.zamalkawy) [![App Store](https://img.shields.io/badge/App_Store-0D6EFD?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/eg/app/zamalkawy-official-fan-app/id6759977047)
+
+### 🩺 MedicaProf and MedicaProf Pro
+
+Two medical apps, one for patients and one for doctors. I worked on the Android apps from 2024 to 2026.
+
+- Built a real-time voice assistant with audio streaming and live transcripts
+- Created a design system module with the team, used by both apps
+- Added push notifications, and Arabic, French and English support
+- Wrote ViewModel unit tests with Turbine and fake repositories
+
+**Built with:** Kotlin, Jetpack Compose, MVI, Hilt, Room, OkHttp, WebSocket, Firebase
+
+[![MedicaProf on Google Play](https://img.shields.io/badge/MedicaProf-1E8E4E?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.medicalprof) [![MedicaProf Pro on Google Play](https://img.shields.io/badge/MedicaProf_Pro-1E8E4E?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.medicaprof.pro)
+
+## 🚀 My own projects
+
+Learning projects from 2023 and 2024, with public code.
 
 | Project | What it is | Built with |
 |---|---|---|
